@@ -25,6 +25,6 @@ Todos os seus jogos de PC num lugar só. O GameShelf acha os jogos espalhados pe
 
 ---
 
-Ao instalar e usar o GameShelf você aceita os [Termos de Uso](TERMOS.md) e a [Política de Privacidade](PRIVACIDADE.md).
+Ao instalar e usar o GameShelf você aceita os [Termos de Uso](TERMOS.md) e a [Política de Privacidade](PRIVACIDADE.md). (English: [Terms of Use](TERMS.md) · [Privacy Policy](PRIVACY.md))
 
 © Dev.wrk. Todos os direitos reservados. O código do GameShelf não é aberto.
