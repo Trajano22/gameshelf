@@ -21,8 +21,10 @@ Todos os seus jogos de PC num lugar só. O GameShelf acha os jogos espalhados pe
 2. Na primeira vez o Windows pode mostrar **"O Windows protegeu o computador"** (o app não tem assinatura digital paga). Clique em **Mais informações** → **Executar assim mesmo**.
 3. Siga o instalador. Depois é só abrir o GameShelf e clicar em **Procurar jogos**.
 
-**Atualizações:** desde a versão 1.3.5 o app se atualiza sozinho. Quando sai uma versão nova, ele baixa e mostra o botão **Atualizar agora**. Quem tem a 1.3.4 ou anterior precisa baixar a versão mais nova e instalar por cima uma vez (sua biblioteca não se perde).
+**Atualizações:** desde a versão 1.3.5 o app se atualiza sozinho. Quando sai uma versão nova, ele baixa e pergunta: **OK** instala, **Talvez mais tarde** lembra depois. Quem tem a 1.3.4 ou anterior precisa baixar a versão mais nova e instalar por cima uma vez (sua biblioteca não se perde).
 
 ---
+
+Ao instalar e usar o GameShelf você aceita os [Termos de Uso](TERMOS.md) e a [Política de Privacidade](PRIVACIDADE.md).
 
 © Dev.wrk. Todos os direitos reservados. O código do GameShelf não é aberto.
