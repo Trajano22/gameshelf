@@ -1,5 +1,7 @@
 # GameShelf
 
+(English: [README.en.md](README.en.md))
+
 Todos os seus jogos de PC num lugar só. O GameShelf acha os jogos espalhados pela Área de Trabalho, pelas suas pastas e pelas lojas (Steam, Epic, Ubisoft, EA, GOG, Xbox, atalhos e `.exe`) e abre cada um com 1 clique.
 
 > O GameShelf se chamava **Deskplay**. Quem já usa recebe o nome novo pela atualização automática, sem perder a biblioteca.
