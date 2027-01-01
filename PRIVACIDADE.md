@@ -1,6 +1,6 @@
 # Política de Privacidade do GameShelf
 
-Válido desde 9 de dezembro de 2026.
+Válido desde 31 de dezembro de 2026.
 
 ## 1. Resumo
 
@@ -21,7 +21,7 @@ Na pasta %APPDATA%\Deskplay: a lista de jogos e apps, tempo jogado, sessões, an
 
 ## 4. O que vai para a internet
 
-Capas e informações dos jogos: o GameShelf envia o nome ou o número do jogo para a Steam (Valve) e para a loja da Microsoft (Xbox) e baixa capa, imagem, ícone, descrição e categoria. Como em qualquer site, esses servidores veem o endereço de internet (IP) do seu computador.
+Capas e informações dos jogos: o GameShelf envia o nome ou o número do jogo para a Steam (Valve), para a loja da Microsoft (Xbox), para a Nintendo e para o Metacritic e baixa capa, imagem, ícone, descrição e categoria. Como em qualquer site, esses servidores veem o endereço de internet (IP) do seu computador.
 
 Atualizações: o GameShelf consulta o GitHub (Microsoft) para saber se existe versão nova e baixa por lá.
 
