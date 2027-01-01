@@ -1,6 +1,6 @@
 # GameShelf Terms of Use
 
-Effective since December 9, 2026.
+Effective since December 31, 2026.
 
 ## 1. What GameShelf is
 
@@ -27,7 +27,7 @@ GameShelf does not download, sell or distribute games. It only opens the program
 
 ## 5. Stores and other companies' brands
 
-Steam, Epic Games, Xbox, Ubisoft, EA, GOG, Battle.net, Riot, Rockstar, Discord and the game names and covers are trademarks of their owners. GameShelf is not affiliated with or endorsed by any of these companies.
+Steam, Epic Games, Xbox, Ubisoft, EA, GOG, Battle.net, Riot, Rockstar, Nintendo, Discord and the game names and covers are trademarks of their owners. GameShelf is not affiliated with or endorsed by any of these companies.
 
 Game covers and texts come from these stores' public pages and are kept only on your computer, for personal use in your library.
 
