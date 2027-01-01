@@ -1,6 +1,6 @@
 # GameShelf Privacy Policy
 
-Effective since December 9, 2026.
+Effective since December 31, 2026.
 
 ## 1. Summary
 
@@ -21,7 +21,7 @@ In the %APPDATA%\Deskplay folder: the list of games and apps, play time, session
 
 ## 4. What goes to the internet
 
-Game covers and information: GameShelf sends the game's name or number to Steam (Valve) and to the Microsoft store (Xbox) and downloads the cover, image, icon, description and category. As with any website, these servers see your computer's internet address (IP).
+Game covers and information: GameShelf sends the game's name or number to Steam (Valve), to the Microsoft store (Xbox), to Nintendo and to Metacritic and downloads the cover, image, icon, description and category. As with any website, these servers see your computer's internet address (IP).
 
 Updates: GameShelf checks GitHub (Microsoft) to see if there is a new version and downloads it from there.
 
