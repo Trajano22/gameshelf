@@ -1,6 +1,6 @@
 # Termos de Uso do GameShelf
 
-Válido desde 9 de dezembro de 2026.
+Válido desde 31 de dezembro de 2026.
 
 ## 1. O que é o GameShelf
 
@@ -27,7 +27,7 @@ O GameShelf não baixa, não vende e não distribui jogos. Ele só abre os progr
 
 ## 5. Lojas e marcas de outras empresas
 
-Steam, Epic Games, Xbox, Ubisoft, EA, GOG, Battle.net, Riot, Rockstar, Discord e os nomes e capas dos jogos são marcas dos seus donos. O GameShelf não tem ligação com nenhuma dessas empresas e não é apoiado por elas.
+Steam, Epic Games, Xbox, Ubisoft, EA, GOG, Battle.net, Riot, Rockstar, Nintendo, Discord e os nomes e capas dos jogos são marcas dos seus donos. O GameShelf não tem ligação com nenhuma dessas empresas e não é apoiado por elas.
 
 As capas e textos dos jogos vêm das páginas públicas dessas lojas e ficam guardados só no seu computador, para uso pessoal na sua biblioteca.
 
